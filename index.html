@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>NEXUS VR | API Gateway</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #0f172a;
+            color: #f8fafc;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            width: min(90%, 650px);
+            padding: 40px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #38bdf8;
+            font-size: 36px;
+        }
+
+        p {
+            color: #94a3b8;
+            line-height: 1.7;
+        }
+
+        .tag {
+            color: #38bdf8;
+            font-size: 13px;
+            letter-spacing: 3px;
+        }
+
+        a {
+            display: block;
+            margin: 12px 0;
+            padding: 14px;
+            border: 1px solid #38bdf8;
+            border-radius: 10px;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        a:hover {
+            background: #38bdf8;
+            color: #0f172a;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <span class="tag">API GATEWAY</span>
+
+        <h1>NEXUS VR</h1>
+
+        <h2>Proxy REST HTTPS</h2>
+
+        <p>
+            Servicio intermediario para el monitoreo remoto
+            de entornos virtuales en tiempo real.
+        </p>
+
+        <p>
+            GitHub Pages &rarr; Vercel &rarr; AWS EC2
+            &rarr; FastAPI &rarr; MySQL RDS
+        </p>
+
+        <a href="/api/health">
+            Verificar servidor
+        </a>
+
+        <a href="/api/ready">
+            Verificar base de datos
+        </a>
+
+        <a href="/api/intentos/ultimos">
+            Consultar ultimos intentos
+        </a>
+
+        <footer>
+            Practica 3.3 - Monitoreo remoto VR
+            <br>
+            Milton Juarez Austria
+            <br>
+            TecNM Campus Pachuca
+        </footer>
+    </main>
+</body>
+</html>
